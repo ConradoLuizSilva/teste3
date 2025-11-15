@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Aventura na Floresta Proibida (HTML Puro)</title>
+    <style>
+        body {
+            font-family: 'Courier New', monospace;
+            background-color: #0d1117;
+            color: #c9d1d9;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .scene {
+            border: 2px solid #30363d;
+            padding: 20px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            background-color: #161b22;
+        }
+
+        h1 {
+            color: #58a6ff;
+            text-align: center;
+        }
+
+        h2 {
+            border-bottom: 1px solid #30363d;
+            padding-bottom: 10px;
+            color: #a371f7;
+        }
+
+        a {
+            display: inline-block;
+            background-color: #238636;
+            color: white;
+            padding: 10px 15px;
+            margin: 5px 0;
+            text-decoration: none;
+            border-radius: 6px;
+            transition: background-color 0.2s;
+        }
+
+        a:hover {
+            background-color: #2ea043;
+        }
+
+        .outcome {
+            color: #f85149;
+            /* Cor de falha */
+            font-weight: bold;
+        }
+
+        .success {
+            color: #3fb950;
+            /* Cor de sucesso */
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>🌳 Aventura na Floresta da Neblina 🌳</h1>
+
+    <div id="inicio" class="scene">
+        <h2>Você Acorda</h2>
+        <p>Você abre os olhos e se encontra no limite de uma floresta densa envolta em neblina. Você não se lembra de
+            como chegou aqui. Há um caminho estreito à esquerda e um rio lamacento à direita.</p>
+
+        <p>O que você faz?</p>
+
+        <a href="#caminho-estreito">Seguir o caminho estreito à esquerda.</a>
+        <a href="#rio-lamacento">Tentar atravessar o rio lamacento à direita.</a>
+    </div>
+
+    <div id="caminho-estreito" class="scene">
+        <h2>O Caminho da Serpente</h2>
+        <p>O caminho estreito leva você a um terreno rochoso. De repente, você ouve um silvo. Uma grande serpente
+            bloqueia a passagem, observando-o.</p>
+
+        <p>O que você faz?</p>
+
+        <a href="#combate">Atacar a serpente com uma pedra.</a>
+        <a href="#recuar">Recuar e tentar voltar ao início.</a>
+    </div>
+
+    <div id="rio-lamacento" class="scene">
+        <h2>Águas Turvas</h2>
+        <p>Ao tentar entrar no rio, você escorrega na lama e cai na água fria. Você perde o equilíbrio e sente algo
+            puxando sua perna.</p>
+
+        <p class="outcome">Fim de Jogo: Você foi puxado para o fundo. Suas roupas pesaram e você não conseguiu escapar.
+        </p>
+
+        <a href="#inicio">Recomeçar a aventura.</a>
+    </div>
+
+    <div id="combate" class="scene">
+        <h2>Batalha Vencida!</h2>
+        <p>Você lança a pedra com força e acerta a serpente na cabeça. Ela se debate por um momento e depois fica
+            imóvel. A passagem está livre. Mais adiante, você vê uma cabana abandonada.</p>
+
+        <p class="success">Você sobreviveu ao combate!</p>
+
+        <a href="#cabana">Entrar na cabana abandonada.</a>
+    </div>
+
+    <div id="cabana" class="scene">
+        <h2>O Fim da Jornada</h2>
+        <p>Dentro da cabana, você encontra um mapa e uma chave. A chave abre uma porta nos fundos, que leva para fora da
+            floresta e para a liberdade.</p>
+
+        <h2 class="success">🎉 PARABÉNS! VOCÊ VENCEU A AVENTURA! 🎉</h2>
+
+        <a href="#inicio">Jogar de novo?</a>
+    </div>
+
+    <div id="recuar" class="scene">
+        <h2>Recuo Estratégico</h2>
+        <p>Você recua lentamente e a serpente não o segue. Você consegue voltar ao ponto de partida.</p>
+
+        <a href="#inicio">Voltar ao início.</a>
+    </div>
+
+</body>
+
+</html>
